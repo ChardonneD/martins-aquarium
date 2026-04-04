@@ -16,6 +16,127 @@ export const database = {
             diet: "Omnivore",
             image: "https://example.com/images/dory.jpg"
         },
+        {
+            name: "Marlin",
+            species: "Clownfish",
+            length: 4,
+            location: "Great Barrier Reef",
+            diet: "Omnivore",
+            image: "https://example.com/images/marlin.jpg"
+        },
+        {
+            name: "Crush",
+            species: "Green Sea Turtle",
+            length: 150,
+            location: "East Australian Current",
+            diet: "Omnivore",
+            image: "https://example.com/images/crush.jpg"
+        },
+        {
+            name: "Squirt",
+            species: "Green Sea Turtle",
+            length: 50,
+            location: "East Australian Current",
+            diet: "Omnivore",
+            image: "https://example.com/images/squirt.jpg"
+        },
+        {
+            name: "Bruce",
+            species: "Great White Shark",
+            length: 300,
+            location: "Sydney Harbor",
+            diet: "Carnivore",
+            image: "https://example.com/images/bruce.jpg"
+        },
+        {
+            name: "Anchor",
+            species: "Hammerhead Shark",
+            length: 200,
+            location: "Sydney Harbor",
+            diet: "Carnivore",
+            image: "https://example.com/images/anchor.jpg"
+        },
+        {
+            name: "Chum",
+            species: "Mako Shark",
+            length: 180,
+            location: "Sydney Harbor",
+            diet: "Carnivore",
+            image: "https://example.com/images/chum.jpg"
+        },
+        {
+            name: "Peach",
+            species: "Starfish",
+            length: 8,
+            location: "Great Barrier Reef",
+            diet: "Filter Feeder",
+            image: "https://example.com/images/peach.jpg"
+        },
+        {
+            name: "Bubbles",
+            species: "Yellow Tang",
+            length: 8,
+            location: "Great Barrier Reef",
+            diet: "Omnivore",
+            image: "https://example.com/images/bubbles.jpg"
+        },
+        {
+            name: "Bloat",
+            species: "Pufferfish",
+            length: 6,
+            location: "Great Barrier Reef",
+            diet: "Omnivore",
+            image: "https://example.com/images/bloat.jpg"
+        },
+        {
+            name: "Gurgle",
+            species: "Moorish Idol",
+            length: 7,
+            location: "Great Barrier Reef",
+            diet: "Omnivore",
+            image: "https://example.com/images/gurgle.jpg"
+        },
+        {
+            name: "Jacques",
+            species: "Cleaner Shrimp",
+            length: 2,
+            location: "Great Barrier Reef",
+            diet: "Omnivore",
+            image: "https://example.com/images/jacques.jpg"
+        },
+        {
+            name: "Gill",
+            species: "Moorish Idol",
+            length: 7,
+            location: "Great Barrier Reef",
+            diet: "Omnivore",
+            image: "https://example.com/images/gill.jpg"
+        },
+        {
+            name: "Flipper",
+            species: "Sea Lion",
+            length: 200,
+            location: "Pacific Coast",
+            diet: "Carnivore",
+            image: "https://example.com/images/flipper.jpg"
+        },
+        {
+            name: "Destiny",
+            species: "Whale Shark",
+            length: 1400,
+            location: "Coral Sea",
+            diet: "Filter Feeder",
+            image: "https://example.com/images/destiny.jpg"
+        },
+        {
+            name: "Hank",
+            species: "Octopus",
+            length: 40,
+            location: "Pacific Coast",
+            diet: "Carnivore",
+            image: "https://example.com/images/hank.jpg"
+        },
+               
     ], 
     tips: [
         {
@@ -49,3 +170,5 @@ export const database = {
         }
     ]
 }
+
+
