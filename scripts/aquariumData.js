@@ -46,7 +46,7 @@ export const database = {
             length: 300,
             location: "Sydney Harbor",
             diet: "Carnivore",
-            image: "https://example.com/images/bruce.jpg"
+            image: "https://th.bing.com/th/id/OIP.r3Z2yUYqSZPsyhI3dPdB9AHaGS?w=207&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
         },
         {
             name: "Anchor",
@@ -54,7 +54,7 @@ export const database = {
             length: 200,
             location: "Sydney Harbor",
             diet: "Carnivore",
-            image: "https://example.com/images/anchor.jpg"
+            image: "https://tse1.mm.bing.net/th/id/OIP.abc123Def456GhI789JkLmNoPqRsTuVw?pid=ImgDet&w=208&h=193&c=7&o=7&rm=3"
         },
         {
             name: "Chum",
@@ -62,7 +62,7 @@ export const database = {
             length: 180,
             location: "Sydney Harbor",
             diet: "Carnivore",
-            image: "https://example.com/images/chum.jpg"
+            image: "https://tse1.mm.bing.net/th/id/OIP.MCl9dJcMwj8pktyH_zwvOgHaG4?pid=ImgDet&w=208&h=193&c=7&o=7&rm=3"
         },
         {
             name: "Peach",
@@ -70,7 +70,7 @@ export const database = {
             length: 8,
             location: "Great Barrier Reef",
             diet: "Filter Feeder",
-            image: "https://example.com/images/peach.jpg"
+            image: "https://i.pinimg.com/originals/1d/6b/2c/1d6b2c573ffb987db8024caf94f92c5c.jpg"
         },
         {
             name: "Bubbles",
@@ -78,7 +78,7 @@ export const database = {
             length: 8,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/bubbles.jpg"
+            image: "https://tse3.mm.bing.net/th/id/OIP.8pxSv9DKEeQAx28YFab72QHaE9?pid=ImgDet&w=208&h=139&c=7&o=7&rm=3"
         },
         {
             name: "Bloat",
@@ -86,15 +86,15 @@ export const database = {
             length: 6,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/bloat.jpg"
+            image: "https://tse3.mm.bing.net/th/id/OIP.8pxSv9DKEeQAx28YFab72QHaE9?pid=ImgDet&w=208&h=139&c=7&o=7&rm=3"
         },
         {
             name: "Gurgle",
-            species: "Moorish Idol",
-            length: 7,
+            species: "Damesel Fish",
+            length: 3,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/gurgle.jpg"
+            image: "https://th.bing.com/th/id/OIP.po0GNwcWOG2ZBxaIdTSWYAHaFj?w=237&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
         },
         {
             name: "Jacques",
@@ -102,7 +102,7 @@ export const database = {
             length: 2,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/jacques.jpg"
+            image: "https://i1.wp.com/www.cruisingtheedge.com/wp-content/uploads/2018/07/Cleaner-shrimp-cleaning-moray-Eel-at-Lawadi.jpg?ssl=1"
         },
         {
             name: "Gill",
@@ -110,7 +110,7 @@ export const database = {
             length: 7,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/gill.jpg"
+            image: "https://th.bing.com/th/id/OIP.a6cL_XoTPheuuiiFpk1w2gHaE7?w=267&h=185&c=7&r=0&o=7&pid=1.7&rm=3/images/gill.jpg"
         },
         {
             name: "Flipper",
@@ -118,7 +118,7 @@ export const database = {
             length: 200,
             location: "Pacific Coast",
             diet: "Carnivore",
-            image: "https://example.com/images/flipper.jpg"
+            image: "https://th.bing.com/th/id/OIP.i6e7p0e5i9EZ3TBY2MeePgHaEo?w=269&h=180&c=7&r=0&o=7&pid=1.7&rm=3/images/flipper.jpg"
         },
         {
             name: "Destiny",
@@ -126,15 +126,15 @@ export const database = {
             length: 1400,
             location: "Coral Sea",
             diet: "Filter Feeder",
-            image: "https://example.com/images/destiny.jpg"
-        },
+            image: "https://th.bing.com/th/id/OIP.MPEhA7p2JzXw1cc1nVXuPQHaEK?w=331&h=186&c=7&r=0&o=7&pid=1.7&rm=3"
+            },
         {
             name: "Hank",
             species: "Octopus",
             length: 40,
             location: "Pacific Coast",
             diet: "Carnivore",
-            image: ""
+            image: "https://images.unsplash.com/photo-1523486230352-65ff5222cea4?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8b2N0b3B1c3xlbnwwfHwwfHx8MA%3D%3D"
         },
                
     ], 
