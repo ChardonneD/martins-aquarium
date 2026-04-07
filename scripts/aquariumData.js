@@ -6,7 +6,7 @@ export const database = {
             length: 3,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/nemo.jpg"
+            image: "https://tse3.mm.bing.net/th/id/OIP.xZtetIrb7ZYTzImnIIS46QHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
         },
         {
             name: "Dory",
@@ -14,15 +14,15 @@ export const database = {
             length: 5,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/dory.jpg"
+            image: "https://tse2.mm.bing.net/th/id/OIP.9LgA6r-8hPAj0JwdFVE_PgHaFG?rs=1&pid=ImgDetMain&o=7&rm=3"
         },
         {
             name: "Marlin",
-            species: "Clownfish",
+            species: "OnyxClownfish",
             length: 4,
             location: "Great Barrier Reef",
             diet: "Omnivore",
-            image: "https://example.com/images/marlin.jpg"
+            image: "https://oceanexist.com/wp-content/uploads/2024/04/Saddleback-Clownfish-Amphiprion-polymnus.webp"
         },
         {
             name: "Crush",
@@ -30,7 +30,7 @@ export const database = {
             length: 150,
             location: "East Australian Current",
             diet: "Omnivore",
-            image: "https://example.com/images/crush.jpg"
+            image: "https://th.bing.com/th/id/OIP.fxX3DQUwwBkKvKzScNNVyAHaEA?w=338&h=182&c=7&r=0&o=7&pid=1.7&rm=3"
         },
         {
             name: "Squirt",
@@ -38,7 +38,7 @@ export const database = {
             length: 50,
             location: "East Australian Current",
             diet: "Omnivore",
-            image: "https://example.com/images/squirt.jpg"
+            image: "https://facts.net/wp-content/uploads/2025/01/40-facts-about-squirt-finding-nemo-1737235789.jpg"
         },
         {
             name: "Bruce",
@@ -134,7 +134,7 @@ export const database = {
             length: 40,
             location: "Pacific Coast",
             diet: "Carnivore",
-            image: "https://example.com/images/hank.jpg"
+            image: ""
         },
                
     ], 
